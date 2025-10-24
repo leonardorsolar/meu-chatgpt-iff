@@ -1,0 +1,93 @@
+# ========================================
+# Arquivos de Ambiente e Configuração
+# ========================================
+.env
+.env.local
+.env.*.local
+*.env
+
+# ========================================
+# Ambiente Virtual Python
+# ========================================
+venv/
+env/
+ENV/
+.venv/
+
+# ========================================
+# Arquivos Python
+# ========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ========================================
+# Jupyter Notebook
+# ========================================
+.ipynb_checkpoints
+
+# ========================================
+# IDEs e Editores
+# ========================================
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ========================================
+# Sistema Operacional
+# ========================================
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# ========================================
+# Testes
+# ========================================
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+
+# ========================================
+# Banco de Dados
+# ========================================
+*.db
+*.sqlite
+*.sqlite3
+
+# ========================================
+# Logs
+# ========================================
+*.log
+logs/
+
+# ========================================
+# Arquivos Temporários
+# ========================================
+*.tmp
+*.bak
+*.swp
+*~
